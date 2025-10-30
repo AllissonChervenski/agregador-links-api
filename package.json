@@ -1,0 +1,24 @@
+{
+  "name": "link_aggregator",
+  "version": "1.0.0",
+  "description": "Link aggregator for a profiles that want to showcase their work",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev":"nodemon index.js"
+  },
+  "keywords": [
+    "aggregator",
+    "profile",
+    "link",
+    "linktree"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
